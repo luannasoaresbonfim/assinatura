@@ -1,0 +1,12 @@
+/* Define a fonte Inter e fallback */
+body { 
+    font-family: 'Inter', sans-serif; 
+}
+
+/* Estilo básico para o canvas */
+.signature-canvas {
+    border: 2px solid #3b82f6; /* Borda azul primária */
+    cursor: crosshair;
+    touch-action: none; /* Previne o scroll em dispositivos touch */
+    background-color: #f9fafb; /* Fundo levemente cinza */
+}
